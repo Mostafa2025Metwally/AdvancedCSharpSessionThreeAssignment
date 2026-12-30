@@ -1,0 +1,17 @@
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.AssemblyInfoInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.AssemblyInfo.cs
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.csproj.CoreCompileInputs.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.sourcelink.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.exe
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.deps.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.runtimeconfig.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.runtimeconfig.dev.json
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\bin\Debug\net10.0\AdvancedCSharpSessionFourAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\refint\AdvancedCSharpSessionFourAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.pdb
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\AdvancedCSharpSessionFourAssignment.genruntimeconfig.cache
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\ref\AdvancedCSharpSessionFourAssignment.dll
+C:\Users\Mostafa\source\repos\Assignments\AdvancedCSharpSessionFourAssignment\obj\Debug\net10.0\Advanced.761D43FA.Up2Date
